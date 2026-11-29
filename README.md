@@ -4,7 +4,7 @@ Destroy hazard object (except solid ones) that caused your death.
 On respawn destroyed objects remain gone.
 
 Mod idea (and requested) by [DeCody](https://youtu.be/yva0W8t1wVg)
-# Die & Delete Hazards (GD 2.209 / Geode v6)
+# Die & Delete Hazards (GD 2.209 / Geode v6 and 6.1.0)
 
 A Geode mod for Geometry Dash: the object that kills you is destroyed, and after respawn it stays gone.
 
