@@ -1,0 +1,71 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "lr70.die-delete-hazards",
+	"name": "Die & Delete Hazards",
+	"version": "v1.1.2",
+	"developer": "lil2kki",
+	"description": "Destroy hazard object caused your death. On respawn, destroyed objects remain gone.",
+	"links": {
+		"community": "https://discord.gg/6SxAbk3bTA",
+		"homepage": "https://t.me/lil2kki_ch",
+		"source": "https://github.com/lil2kki/Die-Delete-Hazards"
+	},
+	"tags": [ "offline", "gameplay", "cheat" ],
+	"settings": {
+		"Objects to destroy at one attempt": {
+			"name": "Objects to destroy at one attempt",
+			"type": "int",
+			"default": 0,
+			"min": -1
+		},
+		"Show state label": {
+			"name": "Show state label",
+			"type": "bool",
+			"default": true
+		},
+		"Spawn Particle": {
+			"name": "Spawn Particle",
+			"type": "string",
+			"default": "explodeEffectGrav.plist"
+		},
+		"Destroy SFX": {
+			"name": "Destroy SFX",
+			"type": "int",
+			"default": 2714
+		},
+		"Add Object Explosion": {
+			"name": "Add Object Explosion",
+			"type": "bool",
+			"default": true
+		},
+		"Explosion Sprites Lifetime": {
+			"name": "Explosion Sprites Lifetime",
+			"type": "float",
+			"default": 3.0,
+			"min": 0.1
+		},
+		"Explosion Sprites Count X": {
+			"name": "Explosion Sprites Count X",
+			"type": "int",
+			"default": 3,
+			"min": 1
+		},
+		"Explosion Sprites Count Y": {
+			"name": "Explosion Sprites Count Y",
+			"type": "int",
+			"default": 3,
+			"min": 1
+		},
+		"Explosion Without Particles": {
+			"name": "Explosion Without Particles",
+			"type": "bool",
+			"default": false
+		}
+	}
+}
