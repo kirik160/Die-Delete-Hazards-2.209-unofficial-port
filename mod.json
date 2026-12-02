@@ -8,7 +8,7 @@
 	},
 	"id": "kirik160.die-delete-hazards-port",
 	"name": "Die Delete Hazards (Unofficial Port)",
-	"version": "v1.1.2",
+	"version": "v1.1.3",
 	"developer": "kirik160",
 	"description": "Destroy hazard object caused your death. On respawn, destroyed objects remain gone. Unofficial port for GD 2.2091, original mod by lil2kki.",
 	"links": {
