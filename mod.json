@@ -6,15 +6,13 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "lr70.die-delete-hazards",
-	"name": "Die & Delete Hazards",
+	"id": "kirik160.die-delete-hazards-port",
+	"name": "Die Delete Hazards (Unofficial Port)",
 	"version": "v1.1.2",
-	"developer": "lil2kki",
-	"description": "Destroy hazard object caused your death. On respawn, destroyed objects remain gone.",
+	"developer": "kirik160",
+	"description": "Destroy hazard object caused your death. On respawn, destroyed objects remain gone. Unofficial port for GD 2.2091, original mod by lil2kki.",
 	"links": {
-		"community": "https://discord.gg/6SxAbk3bTA",
-		"homepage": "https://t.me/lil2kki_ch",
-		"source": "https://github.com/lil2kki/Die-Delete-Hazards"
+		"source": "https://github.com/kirik160/Die-Delete-Hazards-2.209-unofficial-port"
 	},
 	"tags": [ "offline", "gameplay", "cheat" ],
 	"settings": {
