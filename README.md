@@ -54,4 +54,5 @@ Original mod: https://github.com/lil2kki/Die-Delete-Hazards
 
 Permission to publish this port on the Geode Index has been granted by the original author.
 
-![Permission confirmation](file:///C:/Users/KIRILL/Downloads/Screenshot%202026-12-08%20215829.png)
+![Permission confirmation](<img width="958" height="443" alt="Screenshot 2026-12-08 215711" src="https://github.com/user-attachments/assets/95d47803-1d6c-4830-8748-054d4d4c4e88" />
+)
