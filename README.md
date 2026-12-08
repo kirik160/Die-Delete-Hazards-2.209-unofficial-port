@@ -50,3 +50,8 @@ Original mod: lil2kki (LatterRarity70). MIT license, see LICENSE.txt.
 со счётчиком, звук, частицы и вид взрыва.
 
 **Нужно:** Geometry Dash 2.209 и Geode v6.0.0. Мод помечен как чит, для рекордов не подходит.
+## Permission
+Original mod "Die Delete Hazards" by lil2kki (https://github.com/lil2kki/Die-Delete-Hazards).
+This unofficial port is published with the original author's permission.
+Screenshot of permission: (<img width="699" height="432" alt="Screenshot 2026-12-08 214323" src="https://github.com/user-attachments/assets/3839b2bf-cad1-4493-b92d-8b64ac418d36" />
+)
