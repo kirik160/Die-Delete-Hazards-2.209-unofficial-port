@@ -48,13 +48,10 @@ Original mod: lil2kki (LatterRarity70). MIT license, see LICENSE.txt.
 **Настройки:** «Objects to destroy at one attempt» – сколько препятствий можно задеть и не умереть
 (`0` – смерть с первого раза, `-1` – от препятствий вы не умираете вообще); остальные настройки меняют метку
 со счётчиком, звук, частицы и вид взрыва.
-
 ## Permission
 This is an unofficial port of "Die & Delete Hazards" by lil2kki.  
 Original mod: https://github.com/lil2kki/Die-Delete-Hazards
 
 Permission to publish this port on the Geode Index has been granted by the original author.
 
-![Permission confirmation](<img width="958" height="443" alt="Screenshot 2026-12-08 215711" src="https://github.com/user-attachments/assets/5b5e68aa-fa54-43cd-9ecc-c93bf126a704" />
-)
-
+![Permission confirmation](file:///C:/Users/KIRILL/Downloads/Screenshot%202026-12-08%20215829.png)
