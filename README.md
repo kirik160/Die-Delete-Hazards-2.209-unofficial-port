@@ -53,3 +53,21 @@ This is an unofficial port of "Die & Delete Hazards" by lil2kki.
 Original mod: https://github.com/lil2kki/Die-Delete-Hazards
 
 Permission confirmed by lil2kki in this comment: https://github.com/kirik160/Die-Delete-Hazards-2.209-unofficial-port/issues/1#issuecomment-7527955785
+## How this port works
+
+This is an unofficial port of Die & Delete Hazards by lil2kki to GD 2.2091.
+
+What the mod does: when the player dies on a hazard, the mod destroys the
+hazard object itself (with an explosion effect and sound) instead of killing
+the player. There is a configurable limit of hazards destroyed per attempt,
+with an on-screen counter.
+
+How it works under the hood:
+- `PlayLayer::destroyPlayer` is hooked. If the object is an anticheat spike
+  or the destruction limit is reached, the original death happens as normal.
+- Otherwise the object is given the ID of a destroyable object (143) so GD's
+  built-in death animation plays, then the original ID is restored.
+- `GameObject::resetObject` is hooked so that destroyed hazards do not
+  reappear when the level restarts.
+- The anticheat spike field differs between GD versions, so it is detected
+  at compile time to keep the mod buildable on multiple versions.
