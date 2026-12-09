@@ -136,7 +136,7 @@ class $modify(PlayLayerExt, PlayLayer) {
 
 		if (ADD_OBJECT_EXPLOSION) createObjectExplosion(player, object);
 		this->spawnParticle(
-			SPAWN_PARTICLE.c_str(), obj->m_zOrder, //lol
+			SPAWN_PARTICLE.c_str(), obj->m_zOrder, //
 			kCCPositionTypeRelative, obj->getRealPosition()
 		);
 
