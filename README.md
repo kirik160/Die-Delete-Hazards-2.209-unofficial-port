@@ -52,7 +52,4 @@ Original mod: lil2kki (LatterRarity70). MIT license, see LICENSE.txt.
 This is an unofficial port of "Die & Delete Hazards" by lil2kki.  
 Original mod: https://github.com/lil2kki/Die-Delete-Hazards
 
-Permission to publish this port on the Geode Index has been granted by the original author.
-
-![Permission confirmation](<img width="958" height="443" alt="Screenshot 2026-12-08 215711" src="https://github.com/user-attachments/assets/95d47803-1d6c-4830-8748-054d4d4c4e88" />
-)
+Permission confirmed by lil2kki in this comment: https://github.com/kirik160/Die-Delete-Hazards-2.209-unofficial-port/issues/1#issuecomment-7527955785
